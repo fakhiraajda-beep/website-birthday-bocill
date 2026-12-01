@@ -1,0 +1,967 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, HAFIZ AKHYAR 🖤</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: rgb(31, 34, 58);
+    --card: #232853;
+    --purple: #a78bfa;
+    --pink: #e8a8c8;
+    --white: #f8f5ff;
+    --muted: #aaa8bb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+        radial-gradient(circle at 15% 20%, #573a8730, transparent 35%),
+        radial-gradient(circle at 85% 70%, #a34e7925, transparent 35%);
+}
+
+/* STARS */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(1px 1px at 70% 20%, white, transparent),
+        radial-gradient(2px 2px at 50% 80%, white, transparent),
+        radial-gradient(1px 1px at 90% 60%, white, transparent);
+    background-size: 180px 180px;
+    animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .25; }
+    to { opacity: .9; }
+}
+
+/* GENERAL */
+
+section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.small-title {
+    color: var(--purple);
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 40px;
+    line-height: 2;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background: linear-gradient(90deg, #7959c8, #b66c9c);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #a78bfa60;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.hero .moon {
+    font-size: 55px;
+    margin-bottom: 20px;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% { transform: translateY(-12px); }
+}
+
+.hero h1 {
+    font-size: clamp(48px, 10vw, 95px);
+    margin: 15px 0;
+    background: linear-gradient(90deg, white, #bba4ff, #e8a8c8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: var(--pink);
+}
+
+.hero p {
+    max-width: 500px;
+    line-height: 2;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.time-box {
+    min-width: 100px;
+    padding: 25px 15px;
+    border: 1px solid #a78bfa50;
+    border-radius: 18px;
+    background: #171a2e;
+    box-shadow: 0 0 25px #a78bfa15;
+}
+
+.time-box h2 {
+    color: var(--purple);
+    font-size: 35px;
+}
+
+.time-box span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+/* CARDS */
+
+.card {
+    max-width: 580px;
+    padding: 35px;
+    margin: auto;
+    background: linear-gradient(145deg, #191d34, #101321);
+    border: 1px solid #a78bfa40;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #0005;
+}
+
+/* MUSIC */
+
+.music-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: musicBeat 2s infinite;
+}
+
+@keyframes musicBeat {
+    50% { transform: scale(1.1); }
+}
+
+.music-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.photo {
+    height: 280px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #a78bfa55;
+    background: #191d30;
+    transition: .4s;
+}
+
+.photo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #a78bfa50;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.photo:hover img {
+    transform: scale(1.07);
+}
+
+.photo p {
+    display: none;
+}
+
+/* LETTER */
+
+.letter-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid #a78bfa55;
+    background: #15182a;
+    border-radius: 25px;
+    line-height: 2;
+}
+
+.letter-card h2 {
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+#letter {
+    display: none;
+    margin-top: 25px;
+    color: #ded9ed;
+    text-align: left;
+    white-space: pre-line;
+    line-height: 2.1;
+    animation: reveal 1s;
+}
+
+@keyframes reveal {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CAKE */
+
+.cake {
+    font-size: 100px;
+    margin: 20px;
+}
+
+.candle {
+    font-size: 35px;
+    animation: flicker .7s infinite alternate;
+}
+
+@keyframes flicker {
+    from { opacity: 1; }
+    to { opacity: .55; }
+}
+
+.wish {
+    color: var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-top: 20px;
+}
+
+/* ENDING */
+
+.final-text {
+    font-size: clamp(25px, 5vw, 40px);
+    color: var(--pink);
+    margin: 25px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #77758a;
+    font-size: 11px;
+    border-top: 1px solid #ffffff12;
+}
+
+/* MUSIC BUTTON */
+
+.music-control {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: none;
+    background: #8866d4;
+    color: white;
+    font-size: 20px;
+    z-index: 20;
+    cursor: pointer;
+    box-shadow: 0 0 20px #8866d480;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media(max-width:600px) {
+    section { padding: 75px 6%; }
+
+    .time-box {
+        min-width: 72px;
+        padding: 18px 10px;
+    }
+
+    .time-box h2 { font-size: 27px; }
+
+    .photo { height: 250px; }
+
+    .card, .letter-card { padding: 25px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<audio id="music" loop>
+    <source src="music/lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-control" id="musicBtn"
+onclick="toggleMusic()" title="Play music">
+    ♫
+</button>
+
+
+<!-- =========================
+     OPENING PAGE
+========================= -->
+
+<section class="hero" id="home">
+
+    <div class="moon">🌙</div>
+
+    <p class="small-title">
+        A little surprise for someone special
+    </p>
+
+    <h1>Happy Birthday</h1>
+
+    <h2>HAPISS 🖤</h2>
+
+    <br>
+
+    <p>
+        Malam ini sepenuhnya untukmu.
+        Sebuah perayaan kecil bagi seseorang
+        yang membuat hari-hari biasa terasa istimewa.
+    </p>
+
+    <a href="#countdown" class="btn">
+        OPEN YOUR SURPRISE ↓
+    </a>
+
+</section>
+
+
+<!-- =========================
+     COUNTDOWN
+========================= -->
+
+<section id="countdown" class="reveal">
+
+    <p class="small-title">Save this special moment</p>
+
+    <h2 class="section-title">
+        The Day Is Coming ✨
+    </h2>
+
+    <p class="subtitle">
+        Counting every second until January 15, 2027.
+    </p>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <h2 id="days">00</h2>
+            <span>DAYS</span>
+        </div>
+
+        <div class="time-box">
+            <h2 id="hours">00</h2>
+            <span>HOURS</span>
+        </div>
+
+        <div class="time-box">
+            <h2 id="minutes">00</h2>
+            <span>MINUTES</span>
+        </div>
+
+        <div class="time-box">
+            <h2 id="seconds">00</h2>
+            <span>SECONDS</span>
+        </div>
+
+    </div>
+
+    <p id="countdownText"
+       style="margin-top:30px;color:#e8a8c8">
+        Something beautiful is waiting for you.
+    </p>
+
+</section>
+
+
+<!-- =========================
+     MUSIC
+========================= -->
+
+<section id="music-section" class="reveal">
+
+    <p class="small-title">A melody just for you</p>
+
+    <h2 class="section-title">
+        Our Little Song 🎧
+    </h2>
+
+    <p class="subtitle">
+        Some feelings are better expressed through music.
+    </p>
+
+    <div class="card music-card">
+
+        <div class="music-icon">🎵</div>
+
+        <h2>For My Favorite Boy</h2>
+
+        <p style="margin-top:15px">
+           Sebuah lagu untuk seseorang yang membuat
+            duniaku terasa sedikit lebih indah.
+        </p>
+
+        <button class="btn" onclick="toggleMusic()">
+            PLAY / PAUSE ♡
+        </button>
+
+        <p id="musicStatus" style="margin-top:15px">
+            ♡ Waiting for the music...
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PHOTO GALLERY
+========================= -->
+
+<section id="gallery" class="reveal">
+
+    <p class="small-title">Little pieces of happiness</p>
+
+    <h2 class="section-title">
+        Our Memories 📸
+    </h2>
+
+    <p class="subtitle">
+        Every picture has its own little story.
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="images/foto1.jpg" alt="Memory 1">
+        </div>
+
+        <div class="photo">
+            <img src="images/foto2.jpg" alt="Memory 2">
+        </div>
+
+        <div class="photo">
+            <img src="images/foto3.jpg" alt="Memory 3">
+        </div>
+
+        <div class="photo">
+            <img src="images/foto4.jpg" alt="Memory 4">
+        </div>
+
+    </div>
+
+    <p style="color:#aaa8bb;margin-top:25px;font-size:12px">
+        A few moments, a million feelings. ♡
+    </p>
+
+</section>
+
+
+<!-- =========================
+     LOVE LETTER
+========================= -->
+
+<section id="letter-section" class="reveal">
+
+    <p class="small-title">Words from my heart</p>
+
+    <h2 class="section-title">
+        A Letter For You 💌
+    </h2>
+
+    <p class="subtitle">
+        Ada beberapa hal yang ingin dadaa sampaikan kepada hapiss.
+    </p>
+
+    <div class="letter-card">
+
+        <h2>Dear Bocill, ❤️</h2>
+
+        <p style="color:#aaa8bb">
+            Aku membuat sesuatu untukmu.
+            Dan ya, sebaiknya kamu baca semuanya!
+            Hehehe.
+        </p>
+
+        <button class="btn" onclick="openLetter()">
+            OPEN MY LETTER 💌
+        </button>
+
+        <div id="letter">
+
+Happy birthday, bocill!! ❤️
+
+Akhirnya hari yang ditunggu-tunggu datang juga.
+Hari ini adalah hari spesial untuk seseorang
+yang punya tempat tersendiri di hidupku.
+
+Pertama-tama, ajda mau bilang terima kasih.
+Terima kasih sudah hadir, sudah menjadi bagian
+dari hari-hariku, dan sudah memberikan banyak
+cerita yang bisa ajda kenang.
+
+Ajda mungkin nggak selalu bisa mengungkapkan
+semua yang ajda rasakan dengan kata-kata.
+Tapi satu hal yang ingin ajda sampaikan:
+ajda bersyukur bisa mengenal hapiss.
+
+Di umur yang baru ini, ajda berharap hapis
+selalu diberikan kesehatan, kebahagiaan,
+kelancaran dalam setiap urusan, dan kekuatan
+untuk mengejar semua impian hapiss.
+
+Semoga hal-hal yang selama ini hapis perjuangkan
+bisa menemukan jalannya satu per satu.
+Jangan lupa bahagia, jangan terlalu sering
+overthinking, dan jangan lupa istirahat.
+Hapis itu manusia, bukan robot yang harus
+selalu kuat setiap saat. HEHE.
+
+Kalau suatu hari semuanya terasa melelahkan,
+semoga hapis selalu ingat bahwa ada banyak
+hal baik yang masih menunggumu di depan.
+
+Ajda juga berharap kita bisa terus menciptakan
+banyak cerita baru, tertawa karena hal-hal
+receh, dan punya lebih banyak kenangan indah.
+
+Thank you for being you, bocill.
+
+Tetap jadi diri sendiri, tetap semangat,
+dan jangan pernah berhenti bermimpi.
+
+One more thing...
+
+Semoga happis tahu bahwa diri hapis dihargai,
+hapis itu penting, dan hapis layak mendapatkan
+segala hal indah di dunia ini.
+
+Once again, HAPPY BIRTHDAY, BOCILL!!
+
+May this new chapter be your best one yet.
+
+With lots of love,
+Your favorite person. 🖤
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BIRTHDAY CAKE
+========================= -->
+
+<section id="cake-section" class="reveal">
+
+    <p class="small-title">Make a wish, bocill</p>
+
+    <h2 class="section-title">
+        Your Birthday Cake 🎂
+    </h2>
+
+    <p class="subtitle">
+        Close your eyes, make a wish, and blow the candles!
+    </p>
+
+    <div class="card">
+
+        <div class="candle" id="flame">
+            🕯️🕯️🕯️
+        </div>
+
+        <div class="cake">🎂</div>
+
+        <h2 id="cakeText">
+            Happy Birthday, Bocill!
+        </h2>
+
+        <p style="color:#aaa8bb;margin-top:15px">
+            Make a wish. This moment is yours.
+        </p>
+
+        <button class="btn" onclick="blowCandles()">
+            BLOW THE CANDLES! 💨
+        </button>
+
+        <p id="wishMessage" class="wish"></p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FINAL MESSAGE
+========================= -->
+
+<section class="reveal">
+
+    <p class="small-title">One last thing</p>
+
+    <h2 class="section-title">
+        To My Favorite Person
+    </h2>
+
+    <p style="max-width:550px;margin:auto;color:#aaa8bb;line-height:2">
+
+        Hidup penuh dengan kisah-kisah tak terduga,
+        dan ajda senang karena mengenal hapis
+        menjadi salah satu bab favorit ajda.
+
+        <br><br>
+
+       Semoga hari-harimu menjadi lebih cerah,
+        impianmu kian mendekat,
+        dan senyummu tak pernah pudar.
+
+    </p>
+
+    <div class="final-text">
+        HAPPY BIRTHDAY, BOCILL! 🖤
+    </div>
+
+    <p style="color:#aaa8bb;font-size:13px">
+        January 15, 2027 · A day to remember.
+    </p>
+
+    <button class="btn" onclick="celebrate()">
+        ONE MORE SURPRISE! 🎉
+    </button>
+
+</section>
+
+
+<footer>
+    Made with love, especially for Bocill.
+    <br><br>
+    A little website, with a lot of love. ♡
+</footer>
+
+
+<script>
+
+// ==========================
+// COUNTDOWN
+// ==========================
+
+const birthdayDate =
+    new Date(2027, 0, 15, 0, 0, 0).getTime();
+
+function updateCountdown() {
+
+    const now = new Date().getTime();
+    const distance = birthdayDate - now;
+
+    if (distance <= 0) {
+
+        ["days", "hours", "minutes", "seconds"]
+        .forEach(id => {
+            document.getElementById(id).innerHTML = "00";
+        });
+
+        document.getElementById("countdownText")
+        .innerHTML = "HAPPY BIRTHDAY, BOCILL! 🎉";
+
+        return;
+    }
+
+    const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (distance / (1000 * 60 * 60)) % 24
+    );
+
+    const minutes = Math.floor(
+        (distance / (1000 * 60)) % 60
+    );
+
+    const seconds = Math.floor(
+        (distance / 1000) % 60
+    );
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+// ==========================
+// MUSIC PLAYER
+// ==========================
+
+const music = document.getElementById("music");
+
+async function toggleMusic() {
+
+    if (music.paused) {
+
+        try {
+
+            await music.play();
+
+            document.getElementById("musicBtn")
+                .innerHTML = "♫";
+
+            document.getElementById("musicStatus")
+                .innerHTML = "Now playing... ♡";
+
+        } catch (error) {
+
+            alert(
+                "Musik belum bisa diputar. " +
+                "Pastikan file music/lagu.mp3 sudah tersedia."
+            );
+
+        }
+
+    } else {
+
+        music.pause();
+
+        document.getElementById("musicBtn")
+            .innerHTML = "▶";
+
+        document.getElementById("musicStatus")
+            .innerHTML = "Music paused ♡";
+
+    }
+
+}
+
+
+// ==========================
+// LOVE LETTER
+// ==========================
+
+function openLetter() {
+
+    const letter = document.getElementById("letter");
+
+    if (letter.style.display === "block") {
+
+        letter.style.display = "none";
+
+    } else {
+
+        letter.style.display = "block";
+
+    }
+
+}
+
+
+// ==========================
+// BLOW THE CANDLES
+// ==========================
+
+let candlesBlown = false;
+
+function blowCandles() {
+
+    if (candlesBlown) return;
+
+    candlesBlown = true;
+
+    document.getElementById("flame").innerHTML = "💨";
+
+    document.getElementById("cakeText").innerHTML =
+        "Your wish is on its way! ✨";
+
+    document.getElementById("wishMessage").innerHTML =
+        "May all your wishes come true, Bocill! 🖤";
+
+    celebrate();
+
+}
+
+
+// ==========================
+// CELEBRATION
+// ==========================
+
+function celebrate() {
+
+    const emojis = [
+        "❤️", "💜", "✨", "🎉",
+        "💗", "⭐", "🥳", "🖤"
+    ];
+
+    for (let i = 0; i < 55; i++) {
+
+        const item = document.createElement("div");
+
+        item.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        item.style.position = "fixed";
+        item.style.left = Math.random() * 100 + "vw";
+        item.style.top = "-30px";
+        item.style.fontSize =
+            (15 + Math.random() * 20) + "px";
+
+        item.style.zIndex = "1000";
+        item.style.pointerEvents = "none";
+
+        document.body.appendChild(item);
+
+        const animation = item.animate([
+
+            {
+                transform: "translateY(0) rotate(0deg)",
+                opacity: 1
+            },
+
+            {
+                transform:
+                    "translateY(110vh) rotate(360deg)",
+                opacity: 0
+            }
+
+        ], {
+
+            duration: 2500 + Math.random() * 2500,
+            easing: "linear"
+
+        });
+
+        animation.onfinish = () => item.remove();
+
+    }
+
+}
+
+
+// ==========================
+// SCROLL REVEAL
+// ==========================
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>
